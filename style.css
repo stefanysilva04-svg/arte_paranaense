@@ -1,13 +1,13 @@
 :root {
     --cor-fundo: rgb(109, 216, 243) 24;
-    --cor-texto: rgb(49, 149, 207);
+    --cor-texto: rgb(191, 231, 255);
     --cor-principal: rgb(255, 255, 255);
     --cor-secundaria: rgb(140, 189, 245);
     --cor-hover: rgb(107, 193, 243);
     --cor-superficie: rgb(88, 153, 233);
-    --cor-card: rgb(42, 97, 134);
+    --cor-card: rgb(98, 164, 207);
     --cor-legenda: rgb(235, 235, 235);
-    --cor-clara:  rgb(60, 115, 179) 24;
+    --cor-clara:  rgb(58, 127, 206) 24;
     --cor-rodape: rgb(141, 198, 252);
 }
 
